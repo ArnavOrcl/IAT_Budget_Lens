@@ -1,0 +1,51 @@
+.iat-standalone { margin: 0; padding: 0; }
+.iat-standalone .iat-execution { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; margin: 0; padding: 0; border: 0; border-radius: 0; }
+.iat-standalone .section-heading { display: flex; align-items: center; justify-content: space-between; margin: 0; padding: 14px 18px 5px; }
+.iat-standalone .iat-execution > p { margin: 0; padding: 0 18px 12px; }
+.iat-standalone h1 { margin: 0; font-size: 17px; font-weight: 600; letter-spacing: normal; }
+.iat-workflow-layout { flex: 1; display: grid; grid-template-columns: minmax(0,1fr) clamp(300px,22vw,400px); border-top: 1px solid var(--border-soft); }
+.iat-workflow-canvas, .iat-workflow-evidence { min-width: 0; }
+.iat-standalone .execution-diagram { margin: 0; padding: 0; border: 0; border-radius: 0; }
+.iat-standalone .execution-diagram svg { min-width: 850px; }
+.iat-workflow-canvas .execution-key { padding: 10px 16px 0; border-top: 1px solid var(--border-soft); }
+.iat-workflow-canvas .execution-live-status { margin: 5px 16px 12px; }
+.iat-standalone .execution-branch:not(:is(.running,.completed,.failed)),
+.iat-standalone .execution-return:not(.running) { visibility: hidden; }
+.iat-standalone .execution-branch.completed { stroke-dasharray: none; }
+.iat-workflow-evidence { border-inline-start: 1px solid var(--border-soft); background: #fff; }
+.iat-workflow-evidence details { margin: 0; padding: 12px 14px; }
+.iat-workflow-evidence details:first-child { border-top: 0; }
+.iat-workflow-evidence summary { font-size: 13px; }
+.iat-workflow-evidence #execution-event-log { max-height: clamp(210px,33vh,420px); }
+.iat-workflow-evidence .iat-timeline { padding-inline-end: 4px; }
+.iat-workflow-evidence .iat-timeline li {
+ --event-bg: #f3eef9;
+ --event-accent: #60457a;
+ --event-marker: #e7daf4;
+ display: grid;
+ grid-template-columns: 27px minmax(0,1fr) auto;
+ align-items: start;
+ gap: 8px;
+ margin-bottom: 6px;
+ padding: 8px 9px;
+ border: 0;
+ border-inline-start: 3px solid var(--event-accent);
+ border-radius: 7px;
+ background: var(--event-bg);
+ color: #302638;
+}
+.iat-workflow-evidence .iat-timeline li[data-state="completed"] { --event-bg: #edf6ef; --event-accent: #2b6541; --event-marker: #d8ecde; }
+.iat-workflow-evidence .iat-timeline li[data-state="error"] { --event-bg: #fceff1; --event-accent: #953945; --event-marker: #f6dadf; }
+.iat-event-marker { display: grid; place-items: center; min-height: 22px; border-radius: 5px; background: var(--event-marker); color: var(--event-accent); font-weight: 700; }
+.iat-timeline strong { display: block; font-size: 12px; line-height: 1.4; }
+.iat-event-detail { display: block; color: var(--event-accent); font-weight: 600; }
+.iat-event-note { display: block; color: #51495a; overflow-wrap: anywhere; }
+.iat-event-time { color: #51495a; text-align: right; white-space: nowrap; }
+.iat-workflow-evidence .tool-output { max-height: clamp(200px,40vh,500px); margin-top: 10px; white-space: pre-wrap; }
+.iat-workflow-evidence .iat-receipt-note { margin: 0; padding: 0 14px 12px; }
+.iat-timeline-empty { font-size: 11px; margin: 0; }
+#execution-event-log:not(:empty) + .iat-timeline-empty { display: none; }
+@media (max-width: 1050px) {
+ .iat-workflow-layout { grid-template-columns: minmax(0,1fr); }
+ .iat-workflow-evidence { border-inline-start: 0; border-top: 1px solid var(--border-soft); }
+}

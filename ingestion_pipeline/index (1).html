@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Budget Lens | The November Budget Mystery</title>
+<style>
+:root {
+  color-scheme: dark;
+  --deep: #0c2629;
+  --ink: #162a2b;
+  --muted: #486361;
+  --paper: #fff5e3;
+  --mint: #ace4c8;
+  --cream: #fff2da;
+  --coral: #f3a383;
+  --amber: #fbd58a;
+  --stroke: #a4b5a2;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #081a1e;
+  color: var(--cream);
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100dvh; display: grid; justify-items: center; align-content: start; padding: 16px; }
+.shell { width: min(1450px, 100%, calc((100dvh - 82px) * 16 / 9)); container-type: inline-size; }
+.slide { min-height: 56.25cqw; padding: 4.3cqw 5cqw; display: flex; flex-direction: column; justify-content: center; border-radius: 16px; border: 1px solid #ffffff36; background: var(--deep); color: var(--cream); }
+.slide[hidden] { display: none; }
+.slide.architecture-slide { padding: 0; min-height: 0; overflow: hidden; background: var(--paper); }
+.architecture-slide img { display: block; width: 100%; height: auto; }
+.slide.paper { background: var(--paper); color: var(--ink); border-color: #f5d8ad; }
+.slide h1,.slide h2,.slide h3,.slide p,.slide dl,.slide dd { margin: 0; }
+.slide h1,.slide h2 { font-family: Georgia, "Times New Roman", serif; line-height: .99; font-weight: 700; letter-spacing: -.054em; }
+.slide h1 { font-size: 7.9cqw; }
+.slide h2 { font-size: 5.5cqw; }
+.slide h3 { font-size: 1.95cqw; line-height: 1.14; }
+.slide p,.slide li { font-size: 1.58cqw; line-height: 1.38; }
+.slide .scene { margin-bottom: 1.35cqw; font-size: 1.12cqw; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; color: var(--mint); }
+.paper .scene { color: #24655e; }
+.slide .lead { margin-top: 1.25cqw; font-size: 2cqw; max-width: 37ch; }
+.inset { margin-top: 2.2cqw; }
+.two-shot { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.06fr); gap: 3.3cqw; align-items: center; }
+.art { margin: 0; }
+.art-image { min-width: 0; width: 100%; aspect-ratio: 2 / 1; background: #39635c url("budget-lens-skit.png") no-repeat; background-size: 200% 200%; border: 3px solid #eee0bb; box-shadow: .65cqw .65cqw 0 #0003; border-radius: 5px; }
+.paper .art-image { border-color: #315b51; }
+.art-cover { background-position: 0 0; }
+.art-mystery { background-position: 100% 0; }
+.art-cuts { background-position: 0 100%; }
+.art-goal { background-position: 100% 100%; }
+.art figcaption { margin-top: .9cqw; font-size: 1.13cqw; line-height: 1.35; opacity: .82; }
+.dialogue { margin: 1.65cqw 0 0; padding: .72cqw 0 .72cqw 1.2cqw; border-inline-start: 3px solid var(--coral); color: inherit; }
+.dialogue p { font-family: Georgia, serif; font-size: 2cqw; line-height: 1.25; }
+.dialogue cite { display: block; margin-top: .42cqw; font-style: normal; font-size: 1.04cqw; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; color: var(--amber); }
+.paper .dialogue cite { color: #884632; }
+.metric { font-weight: 750; line-height: 1.02; font-variant-numeric: tabular-nums; letter-spacing: -.06em; }
+.slide .big { margin-top: 2.2cqw; font-size: 5.9cqw; }
+.paper .negative { color: #a13835; }
+.dark .positive { color: var(--mint); }
+.readout { margin-top: 1.6cqw !important; display: grid; grid-template-columns: 1fr 1fr; gap: 1.05cqw; }
+.readout div { padding-top: .55cqw; border-top: 1px solid #909e9070; }
+.readout dt { font-size: 1.17cqw; line-height: 1.25; }
+.readout dd { margin-top: .28cqw; font-weight: 750; font-size: 2.25cqw; }
+.rows { margin-top: 2.1cqw; display: grid; }
+.row { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.8fr); align-items: baseline; gap: 2cqw; padding: .95cqw 0; border-bottom: 1px solid #a6baa270; }
+.row:first-child { border-top: 1px solid #a6baa270; }
+.tool-table { margin-top: 2cqw; border-collapse: collapse; font-size: 1.5cqw; line-height: 1.22; }
+.tool-table th,.tool-table td { text-align: left; padding: .73cqw .85cqw; border-bottom: 1px solid #b5c0a976; }
+.tool-table thead { background: #e5ecdc; }
+.tool-table code { font-size: .97em; color: #195a4e; }
+.slide .note { margin-top: 1.05cqw; font-size: 1.24cqw; line-height: 1.35; opacity: .85; }
+.controls { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 9px; }
+.controls button { font: inherit; color: var(--cream); background: #14363a; border: 1px solid #8bb6a766; border-radius: 7px; font-weight: 600; padding: 6px 13px; cursor: pointer; }
+.controls button:disabled { opacity: .42; cursor: default; }
+.controls button:not(:disabled):hover { background: #21504c; }
+.controls output { font-size: 13px; color: #c1d4c9; }
+.slide a { color: var(--mint); font-weight: 650; text-underline-offset: 3px; }
+.links { display: flex; flex-wrap: wrap; gap: .75cqw 2cqw; margin-top: 1.3cqw !important; }
+:focus-visible { outline: 2px solid #e8aa43; outline-offset: 3px; }
+@media (max-width: 720px), (orientation: portrait) {
+  body { padding: 10px; }
+  .shell { width: 100%; }
+  .slide { min-height: 74vh; padding: 23px; }
+  .slide h1 { font-size: clamp(47px, 10vw, 72px); }
+  .slide h2 { font-size: clamp(35px, 7.5vw, 60px); }
+  .slide h3,.slide .lead,.dialogue p { font-size: 18px; }
+  .slide p,.slide li,.tool-table { font-size: 14px; }
+  .slide .scene,.dialogue cite,.art figcaption,.readout dt,.slide .note { font-size: 12px; }
+  .slide .scene { margin-bottom: 10px; }
+  .two-shot,.row { grid-template-columns: 1fr; }
+  .two-shot { gap: 19px; }
+  .slide .big { font-size: 44px; }
+  .readout { gap: 10px; }
+  .readout dd { font-size: 21px; }
+  .row { gap: 5px; padding: 9px 0; }
+  .tool-table th,.tool-table td { padding: 7px 4px; overflow-wrap: anywhere; }
+}
+</style>
+</head>
+<body>
+<div class="shell">
+<main aria-label="Budget Lens presentation">
+<section class="slide dark" id="slide-1" aria-labelledby="title-1">
+  <div class="two-shot">
+    <div>
+      <p class="scene">Budget Lens</p>
+      <h1 id="title-1">The November Budget Mystery</h1>
+      <blockquote class="dialogue"><p>“I was only a little over budget. Then I opened the dashboard.”</p><cite>Maya</cite></blockquote>
+    </div>
+    <figure class="art">
+      <div class="art-image art-cover" role="img" aria-label="Maya opens a long receipt while Ravi and Lens look on."></div>
+      <figcaption>Maya wants answers. Ravi asks the follow-up questions. Lens is the IAT agent.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="slide paper" id="slide-2" aria-labelledby="title-2" hidden>
+  <div class="two-shot">
+    <div>
+      <p class="scene">Problem statement</p>
+      <h2 id="title-2">Where did the money go?</h2>
+      <blockquote class="dialogue"><p>“Okay, I’m over budget. Which purchases pushed me over?”</p><cite>Maya</cite></blockquote>
+      <dl class="readout">
+        <div><dt>November budget</dt><dd>₹31,500</dd></div>
+        <div><dt>Actual spending</dt><dd>₹36,300</dd></div>
+        <div><dt>Net overrun</dt><dd class="negative">₹4,800</dd></div>
+        <div><dt>Dining overrun</dt><dd class="negative">₹2,200</dd></div>
+      </dl>
+    </div>
+    <figure class="art">
+      <div class="art-image art-mystery" role="img" aria-label="Maya studies takeout receipts under a desk lamp."></div>
+      <figcaption>November 2026, one month from the synthetic Budget Lens ledger.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="slide dark" id="slide-3" aria-labelledby="title-3" hidden>
+  <h2 id="title-3">Maya asks Lens for help</h2>
+  <blockquote class="dialogue"><p>“Can we figure out what happened, then see what I could change?”</p><cite>Maya</cite></blockquote>
+  <div class="rows">
+    <div class="row"><h3>Budget Insights</h3><p>Break down Dining by merchant, compare October, and check individual transactions.</p></div>
+    <div class="row"><h3>Optimize My Budget</h3><p>Test ways to close the ₹4,800 gap using eligible spending cuts.</p></div>
+    <div class="row"><h3>Set Financial Goal</h3><p>Check whether Maya can save ₹30,000 by June.</p></div>
+  </div>
+  <p class="note">The demo ledger contains 183 synthetic transactions across six months.</p>
+</section>
+
+<section class="slide architecture-slide" id="slide-4" aria-label="How the IAT agent works" hidden>
+  <img src="budget-lens-architecture.png" alt="Budget Lens sends a question or goal to the IAT agent. Local Qwen picks a tool. Python tools check the synthetic ledger and return results to the agent. The live workflow shows the timeline and receipts.">
+</section>
+
+<section class="slide paper" id="slide-5" aria-labelledby="title-5" hidden>
+  <h2 id="title-5">What the tools can tell us</h2>
+  <blockquote class="dialogue"><p>“Can you show me the receipts behind those numbers?”</p><cite>Ravi</cite></blockquote>
+  <table class="tool-table">
+    <thead><tr><th scope="col">Tool</th><th scope="col">What Lens asks it to do</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><code>query_spending</code></th><td>Break down spending by merchant, category, or week.</td></tr>
+      <tr><th scope="row"><code>compare_periods</code></th><td>Compare two months and show what changed.</td></tr>
+      <tr><th scope="row"><code>inspect_transactions</code></th><td>Look up individual records by ID or filter.</td></tr>
+      <tr><th scope="row"><code>simulate_budget</code></th><td>Calculate savings and the gap left after proposed cuts.</td></tr>
+      <tr><th scope="row"><code>evaluate_goal</code></th><td>Check the monthly savings capacity and build a roadmap.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="slide dark" id="slide-6" aria-labelledby="title-6" hidden>
+  <div class="two-shot">
+    <div>
+      <p class="scene">Optimize My Budget</p>
+      <h2 id="title-6">A way back under budget</h2>
+      <blockquote class="dialogue"><p>“What if I defer a few purchases? Can we test that first?”</p><cite>Maya</cite></blockquote>
+      <dl class="readout">
+        <div><dt>Potential savings</dt><dd class="positive">₹6,500</dd></div>
+        <div><dt>Remaining net gap</dt><dd>₹0</dd></div>
+      </dl>
+      <p class="note">One demo run. The proposed cuts are tied to transactions, and the simulation leaves the budget allocations unchanged.</p>
+    </div>
+    <figure class="art"><div class="art-image art-cuts" role="img" aria-label="Maya and Lens sort receipts to compare possible spending cuts."></div></figure>
+  </div>
+</section>
+
+<section class="slide paper" id="slide-7" aria-labelledby="title-7" hidden>
+  <div class="two-shot">
+    <div>
+      <p class="scene">Set Financial Goal</p>
+      <h2 id="title-7">From a gap to a goal</h2>
+      <blockquote class="dialogue"><p>“I have ₹6,000 saved. Can I get to ₹30,000 in six months?”</p><cite>Maya</cite></blockquote>
+      <p class="metric big inset">₹4,000</p>
+      <p>required per month in this example</p>
+      <p class="note">Python compares the required contribution with the savings capacity estimated from income, commitments, and spending history.</p>
+    </div>
+    <figure class="art"><div class="art-image art-goal" role="img" aria-label="Maya and Ravi review a savings calendar beside Lens."></div></figure>
+  </div>
+</section>
+
+<section class="slide dark" id="slide-8" aria-labelledby="title-8" hidden>
+  <h2 id="title-8">Live demo</h2>
+  <blockquote class="dialogue"><p>“Let’s open November and follow the investigation as it happens.”</p><cite>Ravi</cite></blockquote>
+  <div class="rows">
+    <div class="row"><h3>Dashboard and Categories</h3><p>Find the budget overrun and the categories behind it.</p></div>
+    <div class="row"><h3>Budget Insights</h3><p>Ask about Dining and inspect the agent’s evidence.</p></div>
+    <div class="row"><h3>Budget and goal planning</h3><p>Test a recovery scenario and build a monthly savings roadmap.</p></div>
+    <div class="row"><h3>IAT workflow</h3><p>Watch tool calls and open the receipts as they arrive.</p></div>
+  </div>
+  <p class="links"><a href="http://127.0.0.1:8012/ui/" target="_blank" rel="noopener">Open Budget Lens</a><a href="http://127.0.0.1:8012/iat-working" target="_blank" rel="noopener">Open IAT workflow</a></p>
+</section>
+</main>
+<nav class="controls" aria-label="Slide navigation">
+  <button id="previous" type="button">← Previous</button>
+  <output id="position" aria-live="polite">1 / 8</output>
+  <button id="next" type="button">Next →</button>
+</nav>
+</div>
+<script>
+const slides = [...document.querySelectorAll('.slide')];
+const previous = document.getElementById('previous');
+const next = document.getElementById('next');
+const position = document.getElementById('position');
+let current = 0;
+
+function show(index) {
+  current = Math.max(0, Math.min(slides.length - 1, index));
+  slides.forEach((slide, i) => { slide.hidden = i !== current; });
+  previous.disabled = current === 0;
+  next.disabled = current === slides.length - 1;
+  position.textContent = (current + 1) + ' / ' + slides.length;
+}
+function openFromHash() {
+  const index = slides.findIndex(slide => '#' + slide.id === location.hash);
+  show(index === -1 ? 0 : index);
+}
+function go(index) {
+  if (index < 0 || index >= slides.length) return;
+  show(index);
+  location.hash = slides[index].id;
+}
+previous.onclick = () => go(current - 1);
+next.onclick = () => go(current + 1);
+window.addEventListener('hashchange', openFromHash);
+document.addEventListener('keydown', event => {
+  if (event.ctrlKey || event.altKey || event.metaKey || event.shiftKey) return;
+  const movement = {ArrowLeft: current - 1, PageUp: current - 1, ArrowRight: current + 1,
+    PageDown: current + 1, Home: 0, End: slides.length - 1};
+  if (!Object.hasOwn(movement, event.key)) return;
+  event.preventDefault();
+  go(movement[event.key]);
+});
+openFromHash();
+</script>
+</body>
+</html>

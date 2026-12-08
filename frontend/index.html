@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Budget Lens · Synthetic spending investigator</title>
+<style>
+:root{font-family:'Segoe UI',Arial,sans-serif;color:#141b18;background:#f5f4e8;font-synthesis:none;--muted:#6d7c76;--line:#e3e9e5;--teal:#3c8c79;--lime:#efff84;--panel:#dce5e2}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:25px}body{margin:0;padding:40px 24px;background:linear-gradient(115deg,#fff0dc 0%,#f5f7e6 48%,#e7f4e6 100%);min-height:100vh}button,input,select{font:inherit}button,a,select{-webkit-tap-highlight-color:transparent}button,select{cursor:pointer}button:disabled{opacity:.55;cursor:wait}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #3c8c79;outline-offset:4px}a{color:inherit;text-decoration:none}button{border:0}p{color:var(--muted);line-height:1.65;font-size:13px}h1,h2,h3,p{margin-top:0}h1{font-size:30px;font-weight:650;letter-spacing:-1.1px;margin-bottom:8px}h2{font-size:18px;letter-spacing:-.4px;margin-bottom:8px}h3{font-size:14px}small{font-size:12px;color:var(--muted)}.app{max-width:1510px;margin:auto;display:grid;grid-template-columns:80px minmax(0,1fr);background:white;border:1px solid #ffffffb0;border-radius:34px;overflow:hidden;box-shadow:0 30px 70px -48px #425b40}.rail{background:#dbe4e2;display:flex;align-items:center;flex-direction:column;padding:30px 12px;gap:20px}.brand{font-size:39px;font-weight:800;letter-spacing:-6px;line-height:1;width:44px;text-align:center;padding-right:5px}.rail nav{display:flex;flex-direction:column;gap:16px;margin-top:40px}.nav-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;font-size:22px}.nav-icon.active{background:#101713;color:white}.rail-bottom{margin-top:auto;writing-mode:vertical-rl;letter-spacing:2px;font-size:10px;color:#65776f}.workspace{min-width:0}.topbar{padding:30px 32px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.eyebrow{font-size:10px;font-weight:650;letter-spacing:1.8px;text-transform:uppercase;color:#687a70;margin-bottom:8px}.topbar p{margin:0}.badge{font-size:10px;font-weight:650;letter-spacing:.8px;text-transform:uppercase;background:#f2f6ed;border:1px solid #e6ecdf;border-radius:30px;padding:9px 12px;white-space:nowrap}.badge:before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:#5a9f83;margin-right:7px}.dashboard{display:grid;grid-template-columns:minmax(240px,.85fr) minmax(310px,1.15fr) minmax(300px,1fr);gap:24px;padding:0 30px 30px}.overview{background:var(--panel);border-radius:28px;padding:24px;align-self:start}.section-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}.section-heading h2{margin:0}.circle-icon{width:30px;height:30px;display:grid;place-items:center;border:1px solid #bfcfc7;border-radius:50%;font-size:16px}select{border:1px solid #b6c9be;border-radius:20px;background:transparent;padding:8px 12px;color:#1b3227;font-size:12px;max-width:150px}.hero-label{font-size:12px;color:#53685c}.hero-amount{font-size:clamp(33px,3.2vw,51px);letter-spacing:-2.4px;font-weight:650;margin:8px 0 13px;line-height:1.1;overflow-wrap:anywhere}.budget-used{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#56695f;margin:20px 0 8px}.track{height:6px;background:#c3d2c9;border-radius:8px;overflow:hidden}.fill{height:100%;background:#253d31;border-radius:8px}.hero-note{font-size:11px;margin:12px 0 23px}.pill{border-radius:50px;padding:13px 20px;font-size:12px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:12px;background:#101713;color:white}.hero-actions{display:flex;gap:9px;margin-bottom:23px}.hero-actions .pill{flex:1;padding-inline:10px}.lime{background:var(--lime);color:#16261b}.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}.card{background:#fff;border-radius:21px;padding:18px 15px;min-width:0;min-height:121px}.card small{font-size:10px;display:block;line-height:1.5}.value{font-size:21px;letter-spacing:-.6px;font-weight:600;margin-top:5px;overflow-wrap:anywhere}.card.accent{background:linear-gradient(155deg,#f0ff8c 24%,#ceeaa0 56%,#61a998)}.card.accent small{color:#355b41}.overview-footer{font-size:10px;color:#506559;line-height:1.7;margin:20px 0 0}.spending{padding-top:8px;min-width:0}.subtext{font-size:12px;color:var(--muted)}.category-card{background:#f3f6f2;border-radius:24px;padding:22px 20px;margin-bottom:22px}.legend{display:flex;justify-content:space-between;margin:0 0 22px;font-size:10px;color:#6d7c72}.legend span:first-child:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#658d73;margin-right:6px}.bar-item{margin-bottom:19px}.bar-item:last-child{margin-bottom:0}.bar-meta{display:flex;justify-content:space-between;font-size:12px;margin-bottom:8px}.bar-meta span:last-child{font-weight:600}.bar-track{height:8px;background:#e0e7db;border-radius:10px;position:relative}.bar-fill{height:100%;background:#799e7e;border-radius:10px}.bar-fill.over{background:linear-gradient(90deg,#b7d6aa,#d2df8b)}.bar-marker{position:absolute;top:-3px;height:14px;border-left:2px solid #33483b}.bar-caption{display:flex;justify-content:space-between;gap:8px;font-size:10px;color:#78877a;margin-top:6px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:11px;white-space:nowrap}th,td{padding:12px 7px;text-align:right;border-bottom:1px solid var(--line)}th{font-size:10px;font-weight:500;color:#7a857e}th:first-child,td:first-child{text-align:left;padding-left:0}td:first-child{font-weight:600}td:last-child,th:last-child{padding-right:0}.bad{color:#ab563e}.good{color:#37806a}.insight{background:#f4f7f4;border-radius:26px;padding:24px;min-width:0;align-self:start}.insight .section-heading{margin-bottom:22px}.agent-badge{display:inline-flex;gap:6px;align-items:center;font-size:10px;color:#52715d}.agent-badge:before{content:'';width:6px;height:6px;border-radius:50%;background:#7b9e64}.insight-banner{border-radius:23px;background:linear-gradient(155deg,#efff88 12%,#ddf39b 42%,#77b59d);padding:23px;margin-bottom:24px}.insight-banner .eyebrow{color:#3d5a3f}.insight-amount{font-size:42px;font-weight:600;letter-spacing:-1.8px;margin-bottom:17px}.banner-line{border-top:1px dashed #668b59;padding-top:14px;display:flex;justify-content:space-between;font-size:11px;gap:10px}.question-label{display:block;font-size:12px;font-weight:600;margin:18px 0 10px}.question-wrap{background:white;border:1px solid #e0e8dc;border-radius:18px;padding:13px}input{border:0;background:transparent;width:100%;font-size:12px;color:#23392c;padding:5px 0 9px;min-width:0}input:focus-visible{outline-offset:1px}.explain-button{width:100%;margin:14px 0 16px;padding:15px;font-size:12px}.explain-button .arrow{margin-left:auto}.model-label{font-size:10px;line-height:1.6;display:block;color:#6a7e6c}.answer{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:12px;line-height:1.85;color:#344a3b;margin:13px 0 18px}.answer:empty:before{content:'Your spending story starts here. Ask a question to turn the numbers into a clearer picture.';display:block;color:#829185;font-size:12px;line-height:1.85;padding:8px 0}details{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}summary{font-size:11px;font-weight:600;cursor:pointer;color:#45614c}pre{white-space:pre-wrap;overflow-wrap:anywhere}.tool-output{font-size:10px;line-height:1.7;color:#657b6a;max-height:240px;overflow:auto}.agent-footnote{border-top:1px solid #e0e8dc;padding-top:15px;margin-top:20px;font-size:10px;line-height:1.7;color:#7a8b7e}.status-line{margin:0 30px 22px;border-top:1px solid var(--line);padding-top:14px;display:flex;gap:9px;align-items:flex-start}.status-dot{margin-top:5px;flex-shrink:0;width:6px;height:6px;border-radius:50%;background:#8db097}#status{font-size:11px;color:#687b6c;line-height:1.6}.evidence-section{border-top:1px solid var(--line);padding:27px 30px}.evidence-section>.section-heading{margin-bottom:8px}.evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}.evidence-grid details{min-width:0;margin-top:12px;padding:16px;border:1px solid var(--line);border-radius:17px;background:#fcfdfa}.evidence-grid summary{font-size:12px;line-height:1.7}.evidence-grid p{font-size:11px;margin:13px 0 8px}.evidence-grid pre{font-size:10px;color:#516658;line-height:1.9;max-height:260px;overflow:auto}.privacy-chip{font-size:10px;border:1px solid #dce7d7;border-radius:30px;padding:8px 12px;white-space:nowrap}footer{padding:0 30px 22px}footer p{font-size:10px;color:#8a978e;margin:0}.skip-link{position:absolute;top:-100px;left:25px;background:white;padding:12px;z-index:10}.skip-link:focus{top:12px}@media(min-width:1600px){body{padding:65px 40px}.dashboard{gap:30px}.overview{padding:28px}.insight{padding:28px}}@media(max-width:1200px){body{padding:20px 12px}.dashboard{grid-template-columns:minmax(230px,.8fr) minmax(300px,1.2fr);gap:20px}.insight{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}.insight>.section-heading{grid-column:1/-1}.insight-banner{grid-column:1;grid-row:2/8;align-self:start}.question-label{margin-top:0}.insight .agent-footnote{grid-column:1/-1}.hero-amount{font-size:45px}.topbar{padding:25px}.badge{display:none}}@media(max-width:760px){body{padding:0}.app{border-radius:0;border:0;grid-template-columns:1fr}.rail{padding:12px 20px;flex-direction:row;justify-content:space-between}.brand{font-size:31px}.rail nav{flex-direction:row;margin:0;gap:5px}.nav-icon{width:37px;height:37px;font-size:18px}.rail-bottom{display:none}.topbar{padding:25px 20px;align-items:flex-start}h1{font-size:26px}.topbar p{font-size:11px}.dashboard{grid-template-columns:1fr;padding:0 20px 20px;gap:25px}.overview{padding:24px}.hero-amount{font-size:52px}.cards{grid-template-columns:repeat(4,1fr)}.card{padding:14px 10px;min-height:100px}.value{font-size:18px}.insight{display:block;grid-column:auto}.insight-banner{margin-top:22px}.question-label{margin-top:18px}.status-line{margin:0 20px 20px}.evidence-section{padding:25px 20px}.evidence-grid{grid-template-columns:1fr}.privacy-chip{display:none}footer{padding:0 20px 25px}}@media(max-width:430px){.cards{grid-template-columns:1fr 1fr}.hero-amount{font-size:46px}.topbar{gap:0}.topbar h1{font-size:25px}.overview{border-radius:24px}.insight-amount{font-size:38px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<link rel="stylesheet" href="flat-dashboard.css?v=32">
+<a class="skip-link" href="#main">Skip to dashboard</a>
+<div class="app">
+ <aside class="rail" id="sidebar" aria-label="Main navigation">
+  <a class="brand" href="#main" aria-label="Budget Lens home"><span class="brand-mark" aria-hidden="true">◎</span> Budget Lens</a>
+  <nav>
+   <a class="nav-icon active" href="#main" aria-label="Budget overview" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg> Dashboard</a>
+   <a class="nav-icon" href="#spending" aria-label="Category spending"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3a9 9 0 1 0 10 10H11Z"/><path d="M15 3v6h6a9 9 0 0 0-6-6Z"/></svg> Categories</a>
+   <a class="nav-icon" href="#insights" aria-label="Spending explanation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/></svg> Budget insights</a>
+   <a class="nav-icon" href="#evidence-section" aria-label="Transaction evidence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16m-4-4 4 4-4 4M20 17H4m4-4-4 4 4 4"/></svg> Transactions</a>
+  </nav>
+  <section class="sidebar-agent-actions" aria-labelledby="agent-actions-title">
+   <h2 id="agent-actions-title">AI Agent Actions</h2>
+   <div class="agent-action-buttons">
+    <button type="button" class="pill lime" id="optimize" aria-controls="optimization-panel" disabled>Optimize My Budget</button>
+    <button type="button" class="pill lime" id="goal-action" aria-controls="goal-panel">Set Financial Goal</button>
+   </div>
+  </section>
+  <div class="rail-bottom"><strong>A clearer money story.</strong><p>Trace your spending.<br>Understand the difference.</p><span>LOCAL IAT · SYNTHETIC DEMO</span></div>
+ </aside>
+ <main class="workspace" id="main">
+  <div class="utility-bar"><div class="utility-navigation"><button type="button" id="sidebar-toggle" class="sidebar-toggle" aria-controls="sidebar" aria-expanded="true" aria-label="Hide sidebar" title="Hide sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16M14 9l-3 3 3 3"/></svg></button><span class="utility-title">Your financial workspace <span aria-hidden="true">/</span> <span id="view-breadcrumb">Overview</span></span></div><div class="workspace-profile"><span class="profile-initials">BL</span><span>Demo workspace<small>Synthetic budget · INR</small></span></div></div>
+  <header class="topbar">
+   <div><div class="eyebrow">MONTHLY BUDGET ANALYSIS</div><h1 id="view-title" tabindex="-1">Overview</h1><p id="view-description">Your spending, explained — one transaction at a time.</p></div>
+   <div class="view-controls"><label for="month">Complete month</label><select id="month" aria-label="Select complete month"></select><button class="pill lime" id="load">Refresh <span aria-hidden="true">↻</span></button></div>
+  </header>
+  <div class="cards" id="cards" aria-label="Monthly budget summary"></div>
+  <div class="dashboard">
+   <section class="overview" aria-labelledby="overview-title">
+    <div class="section-heading"><h2 id="overview-title">Monthly overview</h2><span class="circle-icon" aria-hidden="true">↗</span></div>
+    <div class="hero-label">Total spending</div><div class="hero-amount" id="hero-actual">—</div>
+    <div class="budget-used"><span>Monthly budget used</span><strong id="used-percent">—</strong></div>
+    <div class="track" role="img" id="budget-track" aria-label="Budget usage"><div class="fill" id="budget-fill" style="width:0%"></div></div>
+    <p class="hero-note" id="hero-note">Choose a month to see your spending picture.</p>
+    <div class="hero-actions"><a href="#insights" class="pill">Find out why <span aria-hidden="true">↗</span></a><a href="#spending" class="pill lime">View categories</a></div>
+    <p class="overview-footer">A clear view of your allocations, actuals, and the difference in between.</p>
+   </section>
+   <section class="spending" id="spending" aria-labelledby="spending-title" hidden>
+    <div class="section-heading"><div><h2 id="spending-title">Spending by category</h2><span class="subtext" id="category-count">Your category breakdown</span></div><span aria-hidden="true">···</span></div>
+    <div class="category-card"><div class="legend"><span>Actual spending</span><span>│ Budget marker</span></div><div id="spending-bars"></div><p class="chart-note">Each row is scaled to its own category budget and actual.</p></div>
+    <div class="section-heading"><h3 style="margin:0">Budget vs. actual</h3><small>INR</small></div>
+    <div class="scroll"><table><caption style="position:absolute;width:1px;height:1px;overflow:hidden">Monthly category allocations, actuals and deviations in INR</caption><thead><tr><th scope="col">Category</th><th scope="col">Budget</th><th scope="col">Actual</th><th scope="col">Difference</th></tr></thead><tbody id="categories"></tbody></table></div>
+    <p class="table-note">Positive differences exceed budget. Green values are underspend offsets.</p>
+   </section>
+   <section class="insight" id="insights" aria-labelledby="insight-title" hidden>
+    <div class="section-heading"><h2 id="insight-title">Understand your budget deviation</h2><div class="insight-header-actions"><span class="agent-badge">Local AI</span><button type="button" id="iat-panel-toggle" class="iat-panel-toggle" aria-controls="iat-panel" aria-expanded="false">See how IAT works <span aria-hidden="true">↗</span></button></div></div>
+    <div class="insight-workspace iat-panel-hidden"><div class="insight-chat">
+    <div class="optimization-panel" id="optimization-panel" hidden>
+     <p>Explore spending cuts for the selected month and see their estimated savings.</p>
+     <details>
+      <summary>Protect categories from cuts</summary>
+      <div class="optimization-preferences">
+       <label><input type="checkbox" name="protect" value="Dining"> Dining</label>
+       <label><input type="checkbox" name="protect" value="Transport"> Transport</label>
+       <label><input type="checkbox" name="protect" value="Shopping"> Shopping</label>
+       <label><input type="checkbox" name="protect" value="Subscriptions"> Subscriptions</label>
+      </div>
+     </details>
+     <p id="optimization-status" role="status" hidden></p>
+     <div id="optimization-report" hidden></div>
+    </div>
+    <section id="goal-panel" hidden>
+     <form id="goal-form">
+      <div class="goal-fields">
+       <label>Savings target (₹)<input name="target_paise" type="number" min="0.01" max="100000000" step="0.01" required></label>
+       <label>Deadline month<input name="deadline" type="month" aria-describedby="goal-deadline-hint" required></label>
+       <label>Monthly take-home income (₹)<input name="income_paise" type="number" min="0" max="100000000" step="0.01"></label>
+       <label>Already saved (₹)<input name="saved_paise" type="number" min="0" max="100000000" step="0.01" value="0"></label>
+       <label>Monthly commitments outside this ledger (₹)<input name="other_commitments_paise" type="number" min="0" max="100000000" step="0.01" value="0"></label>
+      </div>
+      <p id="goal-deadline-hint">Contributions start next month. The plan estimates expenses from up to three complete months ending with the selected month.</p>
+      <details>
+       <summary>Protect categories from cuts</summary>
+       <div class="optimization-preferences">
+        <label><input type="checkbox" name="protect" value="Dining"> Dining</label>
+        <label><input type="checkbox" name="protect" value="Transport"> Transport</label>
+        <label><input type="checkbox" name="protect" value="Shopping"> Shopping</label>
+        <label><input type="checkbox" name="protect" value="Subscriptions"> Subscriptions</label>
+       </div>
+      </details>
+      <button id="goal-submit" class="pill goal-submit" type="submit">Build savings plan</button>
+     </form>
+     <p id="goal-status" role="status" hidden></p>
+     <div id="goal-report" hidden></div>
+    </section>
+    <div id="budget-chat">
+    <div class="ai-message-row snapshot-message">
+     <span class="ai-logo" role="img" aria-label="Budget Lens AI"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/><path d="M19 3v4M17 5h4"/></svg></span>
+     <div class="insight-banner"><div class="ai-sender">Budget Lens <span>AI assistant · Budget snapshot</span></div><div class="eyebrow" id="deviation-title">NET BUDGET DEVIATION</div><div class="insight-amount" id="insight-net">—</div><div class="banner-line"><span id="driver-label">Largest contributor</span><strong id="top-driver">—</strong></div><div class="inline-ai-answer"><small class="model-label" id="label">Ask a question below to explain this budget deviation.</small><pre class="answer" id="answer" aria-live="polite"></pre><div id="friendly-findings" aria-live="polite" hidden></div><details id="full-findings-details" hidden><summary>Full evidence report</summary><pre id="full-findings" class="tool-output"></pre></details></div></div>
+    </div>
+    <label class="question-label" for="question">What would you like to understand?</label>
+    <div class="question-wrap"><input id="question" maxlength="600" value="Where did my additional spending go?"></div>
+    <button class="pill explain-button" id="explain">Explain my spending ↗</button>
+    </div>
+    </div>
+    <aside class="iat-execution" id="iat-panel" aria-labelledby="iat-execution-title" aria-hidden="true" inert hidden><div class="section-heading"><h3 id="iat-execution-title">Live IAT workflow</h3><span id="iat-run-status" class="iat-run-status" role="status">Ready</span></div>
+     <p>Native IAT investigator · local Qwen · Python-verified findings</p>
+     <div class="execution-diagram" id="iat-live-graph"></div>
+     <div class="execution-key"><span><i class="key-running"></i>Running</span><span><i class="key-complete"></i>Completed</span><span><i class="key-failed"></i>Failed</span><span><i class="key-idle"></i>Not called</span></div>
+     <p id="execution-live-status" class="execution-live-status" role="status">Run an explanation to watch actual execution.</p>
+     <details class="execution-event-details"><summary>Execution timeline</summary><ol id="execution-event-log"></ol></details>
+     <details class="execution-receipt-details"><summary>Returned tool receipts</summary><pre class="tool-output" id="tools">No tool results yet. Run an explanation to inspect actual receipts.</pre></details>
+     <p class="iat-receipt-note">Live backend events drive the animation. Numbers show completion order; repeated model or tool steps collect multiple numbers. Unused tools stay inactive.</p>
+    </aside></div>
+    <div class="agent-footnote" id="agent-footnote">Qwen chooses up to three investigations. Python calculates and formats the findings.</div>
+   </section>
+  </div>
+  <div class="status-line"><span class="status-dot" aria-hidden="true"></span><div id="status" role="status" aria-live="polite">Loading your synthetic budget…</div></div>
+  <section class="evidence-section" id="evidence-section" aria-labelledby="evidence-title" hidden>
+   <div class="section-heading"><div><div class="eyebrow">BEHIND THE NUMBERS</div><h2 id="evidence-title">Every insight has a paper trail.</h2></div><span class="privacy-chip">Synthetic transactions only</span></div>
+   <p>Explore merchant changes, recent history, and the exact transactions behind each category.</p>
+   <section class="transaction-chart" aria-labelledby="transaction-chart-title">
+    <div class="section-heading"><div><h3 id="transaction-chart-title">Daily spending activity</h3><p>Net spending by posting date, including refunds.</p></div><div class="chart-filter"><label for="transaction-category">Graph category</label><select id="transaction-category"><option value="">All categories</option></select></div></div>
+    <div id="transaction-chart-summary" class="transaction-chart-summary"></div>
+    <div class="transaction-chart-scroll"><svg id="transaction-chart" viewBox="0 0 1000 300" role="img" aria-labelledby="transaction-svg-title transaction-svg-description"></svg></div>
+    <div class="transaction-chart-key"><span><i class="spend-key"></i>Net spending</span><span><i class="refund-key"></i>Net refund</span><span>Days of selected month · INR</span></div>
+    <p id="transaction-chart-detail" class="transaction-chart-detail" aria-live="polite">Hover or focus a bar to inspect that day.</p>
+    <p class="chart-note">The category filter applies to this graph. The complete transaction evidence remains below. Transfers are excluded.</p>
+   </section>
+   <div id="evidence" class="evidence-grid"></div>
+  </section>
+  <footer><p>June–November 2026 · Complete synthetic months · Fixed allocations · Posted refunds included · Transfers excluded. No bank connections, payments, or investment recommendations.</p></footer>
+ </main>
+</div>
+<script src="evidence-graphs.js?v=1"></script>
+<script src="insight-cards.js?v=1"></script>
+<script src="iat-run-trace.js?v=1"></script>
+<script src="execution-diagram.js?v=11"></script>
+<script src="optimization.js?v=6"></script>
+<script src="goal.js?v=2"></script>
+<script>
+const $=id=>document.getElementById(id);let current=null;
+const money=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:2}).format(n/100);
+function element(tag,text,parent,cls){let e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;parent.append(e);return e}
+function evidenceTable(parent,caption,columns,rows,ledger=false){
+ const wrap=element('div','',parent,'evidence-table-wrap'+(ledger?' ledger-wrap':''));
+ wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label',caption+'; scroll to see all columns');
+ const table=element('table','',wrap,'evidence-table');element('caption',caption,table);
+ const head=element('tr','',element('thead','',table));
+ columns.forEach(column=>{const cell=element('th',column.label,head,column.numeric?'numeric':'');cell.scope='col'});
+ const body=element('tbody','',table);
+ for(const row of rows){const tr=element('tr','',body);row.forEach((value,index)=>{
+  const td=element('td','',tr,columns[index].numeric?'numeric':'');
+  if(value&&typeof value==='object')element('span',value.label,td,value.className);else td.textContent=value;
+ })}
+ return table;
+}
+async function request(url,options){let r=await fetch(url,options);if(!r.ok)throw Error('Request failed ('+r.status+'). '+await r.text());return r.json()}
+function render(r){
+ current=r;
+ $('hero-actual').textContent=money(r.actual_paise);
+ let used=r.budget_paise>0?r.actual_paise/r.budget_paise*100:0;
+ $('used-percent').textContent=used.toFixed(1)+'%';$('budget-fill').style.width=Math.min(100,Math.max(0,used))+'%';
+ $('budget-track').setAttribute('aria-label',used.toFixed(1)+' percent of monthly budget used');
+ $('hero-note').textContent=money(Math.abs(r.net_deviation_paise))+(r.net_deviation_paise>0?' above your monthly allocation.':r.net_deviation_paise<0?' below your monthly allocation.':' deviation. Your budget is balanced.');
+ renderSnapshotDeviation(r.net_deviation_paise);
+ let over=r.categories.filter(c=>c.deviation_paise>0);
+ $('top-driver').textContent=over.length?over[0].category:'Within budget';
+ $('driver-label').textContent=over.length?'Largest overrun':'Category overview';
+ $('category-count').textContent=over.length+' of '+r.categories.length+' categories over budget';
+ $('cards').replaceChildren();
+ for(const [label,value,accent] of [['Monthly budget',r.budget_paise,false],['Net deviation',r.net_deviation_paise,true],['Gross overspend',r.gross_overspend_paise,false],['Underspend offset',r.underspend_offset_paise,false]]){
+  const card=element('div','',$('cards'),'card'+(accent?' accent':''));element('small',label,card);element('div',money(value),card,'value');
+ }
+ $('spending-bars').replaceChildren();$('categories').replaceChildren();$('evidence').replaceChildren();
+ for(let c of r.categories){
+  let bar=element('div','',$('spending-bars'),'bar-item'),meta=element('div','',bar,'bar-meta');
+  element('span',c.category,meta);element('span',money(c.actual_paise),meta);
+  let track=element('div','',bar,'bar-track'),max=Math.max(c.budget_paise,c.actual_paise,1)*1.13;
+  track.setAttribute('role','img');track.setAttribute('aria-label',c.category+': actual '+money(c.actual_paise)+', budget '+money(c.budget_paise));
+  track.title=c.category+' · Actual '+money(c.actual_paise)+' · Budget '+money(c.budget_paise)+' · Difference '+money(c.deviation_paise);
+  element('div','',track,'bar-fill'+(c.deviation_paise>0?' over':'')).style.width=Math.max(0,c.actual_paise/max*100)+'%';
+  element('span','',track,'bar-marker').style.left=c.budget_paise/max*100+'%';
+  let caption=element('div','',bar,'bar-caption');element('span','Budget '+money(c.budget_paise),caption);element('span',(c.deviation_paise>0?'+':'')+money(c.deviation_paise),caption,c.deviation_paise>0?'bad':'good');
+  let row=element('tr','',$('categories'));for(let v of [c.category,money(c.budget_paise),money(c.actual_paise),money(c.deviation_paise)])element('td',v,row);row.lastChild.className=c.deviation_paise>0?'bad':'good';
+  const d=element('article','',$('evidence'),'category-bento'),summary=element('div','',d,'bento-header');
+  const heading=element('div','',summary);element('h3',c.category,heading,'evidence-category-name');
+  element('span',c.share_of_gross_overspend_pct+'% of gross overspend',heading,'evidence-share');
+  const toggle=element('div','',summary,'bento-toggle');toggle.setAttribute('role','group');toggle.setAttribute('aria-label',c.category+' evidence view');
+  const graphButton=element('button','Graph',toggle),tableButton=element('button','Table',toggle);
+  graphButton.type=tableButton.type='button';
+  const content=element('div','',d,'evidence-content'),stats=element('div','',content,'evidence-stat-row');
+  for(const [label,value] of [['Net spending',money(c.actual_paise)],['Current expenses',String(c.expense_count)],['Prior overspent months',c.history.overspent_months+' of '+c.history.months_available]]){
+   const stat=element('div','',stats);element('small',label,stat);element('strong',value,stat);
+  }
+  const graphs=element('div','',content,'bento-graphs');renderEvidenceGraphs(graphs,c,r.month);
+  const tables=element('div','',content,'bento-tables');
+  const categoryKey=c.category.toLowerCase().replace(/\s+/g,'-');graphs.id='graphs-'+categoryKey;tables.id='tables-'+categoryKey;
+  graphButton.setAttribute('aria-controls',graphs.id);tableButton.setAttribute('aria-controls',tables.id);
+  function selectMode(mode){
+   evidenceModes[c.category]=mode;graphs.hidden=mode!=='graph';tables.hidden=mode!=='table';
+   graphButton.setAttribute('aria-pressed',String(mode==='graph'));tableButton.setAttribute('aria-pressed',String(mode==='table'));
+   d.classList.toggle('is-table',mode==='table');
+  }
+  graphButton.onclick=()=>selectMode('graph');tableButton.onclick=()=>selectMode('table');selectMode(evidenceModes[c.category]||'graph');
+  const context=element('div','',tables,'evidence-context'),historyPanel=element('div','',context);
+  if(c.history.prior_months.length){
+   evidenceTable(historyPanel,c.category+' · Recent history',[{label:'Month'},{label:'Spending',numeric:true},{label:'Expenses',numeric:true}],
+    c.history.prior_months.map(h=>[new Date(h.month+'-01T12:00:00').toLocaleDateString('en-IN',{month:'short',year:'numeric'}),money(h.actual_paise),String(h.expense_count)]));
+  }else element('p','No earlier months are available for this category.',historyPanel);
+  evidenceTable(context,c.category+' · Merchant breakdown',[{label:'Merchant'},{label:'Net spending',numeric:true},{label:'Vs. previous month',numeric:true}],
+   c.merchants.map(m=>[m.merchant,money(m.net_paise),m.delta_vs_previous_paise===null?'No baseline':(m.delta_vs_previous_paise>0?'+':'')+money(m.delta_vs_previous_paise)]));
+  const sorted=[...c.evidence].sort((a,b)=>a.date.localeCompare(b.date)||a.id.localeCompare(b.id));
+  evidenceTable(tables,c.category+' · Transactions ('+sorted.length+')',[{label:'Transaction ID'},{label:'Date'},{label:'Merchant'},{label:'Amount',numeric:true},{label:'Type'}],
+   sorted.map(t=>[t.id,new Date(t.date+'T12:00:00').toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'}),t.merchant,money(t.amount_paise),{label:t.kind==='refund'?'Refund':'Expense',className:'transaction-type '+(t.kind==='refund'?'type-refund':'type-expense')}]),true);
+ }
+}
+function renderSnapshotDeviation(deviation){
+ const amount=$('insight-net');
+ const state=deviation>0?'over':deviation<0?'under':'balanced';
+ $('deviation-title').textContent={over:'Net budget deviation · Over budget',under:'Net budget deviation · Under budget',balanced:'Net budget deviation · On budget'}[state];
+ amount.dataset.budgetState=state;
+ amount.textContent=money(deviation);
+ if(state!=='balanced'){
+  const icon=element('span',state==='over'?'!':'☺︎',amount,'budget-deviation-icon');
+  icon.setAttribute('aria-hidden','true');
+ }
+}
+function renderTransactionGraph(){
+ if(!current)return;
+ const filter=$('transaction-category'),previous=filter.value;
+ filter.replaceChildren();element('option','All categories',filter).value='';
+ for(const c of current.categories)element('option',c.category,filter).value=c.category;
+ filter.value=[...filter.options].some(o=>o.value===previous)?previous:'';
+ const rows=current.categories.filter(c=>!filter.value||c.category===filter.value).flatMap(c=>c.evidence);
+ const [year,month]=current.month.split('-').map(Number),days=new Date(year,month,0).getDate();
+ const daily=Array.from({length:days},(_,i)=>({day:i+1,net:0,rows:[]}));
+ for(const row of rows){const point=daily[Number(row.date.slice(8,10))-1];point.net+=row.amount_paise;point.rows.push(row)}
+ const total=daily.reduce((sum,p)=>sum+p.net,0),peak=daily.reduce((a,b)=>b.net>a.net?b:a);
+ $('transaction-chart-summary').replaceChildren();
+ for(const [label,value] of [['Net amount',money(total)],['Transactions',String(rows.length)],['Highest net-spend day',peak.net>0?'Day '+peak.day+' · '+money(peak.net):'No positive spending']]){
+  const metric=element('div','',$('transaction-chart-summary'));element('small',label,metric);element('strong',value,metric);
+ }
+ const svg=$('transaction-chart');svg.replaceChildren();
+ function shape(tag,attrs={},text,parent=svg){const node=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [key,value] of Object.entries(attrs))node.setAttribute(key,String(value));if(text!==undefined)node.textContent=text;parent.append(node);return node}
+ shape('title',{id:'transaction-svg-title'},'Daily net spending for '+current.month+(filter.value?' · '+filter.value:''));
+ shape('desc',{id:'transaction-svg-description'},'Amounts in INR. Expenses are positive and refunds reduce the net amount on their posting date. Net total '+money(total)+'. Exact daily values are available by focusing each bar.');
+ const left=88,top=16,width=894,height=230,bottom=top+height;
+ const high=Math.max(100,...daily.map(p=>p.net))*1.12,low=Math.min(0,...daily.map(p=>p.net))*1.12;
+ const y=value=>top+(high-value)/(high-low)*height,zero=y(0),step=width/days;
+ for(let i=0;i<=4;i++){
+  const value=high-(high-low)*i/4,position=y(value);
+  shape('line',{x1:left,x2:left+width,y1:position,y2:position,class:'chart-grid-line'});
+  shape('text',{x:left-12,y:position+4,'text-anchor':'end',class:'chart-axis'},money(Math.round(value)));
+ }
+ shape('line',{x1:left,x2:left+width,y1:zero,y2:zero,class:'chart-zero-line'});
+ for(const point of daily){
+  const x=left+(point.day-1)*step+step*.2,barWidth=step*.6;
+  const description=current.month+'-'+String(point.day).padStart(2,'0')+' · Net '+money(point.net)+' · '+point.rows.length+' transactions'+(point.rows.length?' · '+point.rows.map(r=>r.id).join(', '):'');
+  const rect=shape('rect',{x,y:point.net>=0?y(point.net):zero,width:barWidth,height:Math.max(2,Math.abs(y(point.net)-zero)),rx:4,class:point.net<0?'transaction-bar refund':'transaction-bar',tabindex:0,role:'img','aria-label':description});
+  shape('title',{},description,rect);
+  rect.addEventListener('mouseenter',()=>{$('transaction-chart-detail').textContent=description});
+  rect.addEventListener('focus',()=>{$('transaction-chart-detail').textContent=description});
+  if(point.day===1||point.day%5===0||point.day===days)shape('text',{x:x+barWidth/2,y:bottom+26,'text-anchor':'middle',class:'chart-axis'},String(point.day));
+ }
+ $('transaction-chart-detail').textContent=rows.length?'Hover or focus a bar to inspect the date, net amount, and transaction IDs.':'No transactions in this category for the selected month.';
+}
+$('transaction-category').addEventListener('change',renderTransactionGraph);
+async function load(){
+ $('optimize').disabled=true;
+ $('goal-submit').disabled=true;
+ resetOptimization();
+ $('goal-report').hidden=$('goal-status').hidden=true;
+ try{
+  $('status').textContent='Loading calculated evidence…';
+  render(await request('/report/'+$('month').value));
+  renderTransactionGraph();
+  resetFriendlyFindings();
+  resetIatDiagram();
+  $('answer').textContent='';
+  $('tools').textContent='No tool results yet.';
+  $('iat-run-status').textContent='Ready';
+  $('label').textContent='Ask a question below to explain this budget deviation.';
+  $('status').textContent='Evidence ready. Underspend offset: '+money(current.underspend_offset_paise);
+  $('optimize').disabled=$('goal-submit').disabled=false;
+ }catch(error){
+  $('status').textContent=error.message;
+ }
+}
+$('load').onclick=load;$('month').onchange=load;
+let iatPanelAnimation;
+$('iat-panel-toggle').onclick=()=>{
+ const button=$('iat-panel-toggle'),panel=$('iat-panel'),layout=document.querySelector('.insight-workspace');
+ const opening=button.getAttribute('aria-expanded')!=='true';
+ iatPanelAnimation?.cancel();button.setAttribute('aria-expanded',String(opening));
+ button.querySelector('span').textContent=opening?'↘':'↗';
+ panel.setAttribute('aria-hidden',String(!opening));panel.inert=!opening;
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(opening){panel.hidden=false;layout.classList.remove('iat-panel-hidden')}
+ const frames=opening?[{opacity:0,transform:'translateX(24px)'},{opacity:1,transform:'translateX(0)'}]:[{opacity:1,transform:'translateX(0)'},{opacity:0,transform:'translateX(24px)'}];
+ iatPanelAnimation=panel.animate(frames,{duration:reduced?0:200,easing:'ease-out'});
+ iatPanelAnimation.finished.then(()=>{
+  if(button.getAttribute('aria-expanded')==='false'){panel.hidden=true;layout.classList.add('iat-panel-hidden')}
+ }).catch(()=>{});
+};
+$('sidebar-toggle').onclick=()=>{
+ const collapsed=document.querySelector('.app').classList.toggle('sidebar-collapsed');
+ $('sidebar').hidden=collapsed;
+ $('sidebar-toggle').setAttribute('aria-expanded',String(!collapsed));
+ $('sidebar-toggle').setAttribute('aria-label',collapsed?'Show sidebar':'Hide sidebar');
+ $('sidebar-toggle').title=collapsed?'Show sidebar':'Hide sidebar';
+};
+const views={
+ '#main':{name:'dashboard',title:'Overview',description:'Your spending, explained — one transaction at a time.'},
+ '#spending':{name:'categories',title:'Categories',description:'Compare actual spending with your allocations, category by category.'},
+ '#insights':{name:'insights',title:'Budget insights',description:'Ask your local AI agent to explain the evidence behind your spending.'},
+ '#optimize':{name:'insights',title:'Optimize My Budget',description:'Test a recovery plan against your spending and monthly budget.'},
+ '#goal':{name:'insights',title:'Set Financial Goal',description:'Build a monthly savings plan from your goal and spending history.'},
+ '#evidence-section':{name:'transactions',title:'Transactions',description:'Inspect the transactions, merchant changes, and historical spending behind the numbers.'}
+};
+function showView(hash,focus=false){
+ const key=Object.hasOwn(views,hash)?hash:'#main',view=views[key];
+ const optimizing=key==='#optimize', goalPlanning=key==='#goal';
+ document.querySelector('.workspace').dataset.view=view.name;
+ document.querySelector('.overview').hidden=view.name!=='dashboard';
+ $('cards').hidden=view.name!=='dashboard';
+ $('spending').hidden=view.name!=='categories';
+ $('insights').hidden=view.name!=='insights';
+ $('budget-chat').hidden=optimizing||goalPlanning;
+ $('optimization-panel').hidden=!optimizing;
+ $('goal-panel').hidden=!goalPlanning;
+ $('insight-title').textContent=goalPlanning?'Savings goal':optimizing?'Budget recovery plan':'Understand your budget deviation';
+ $('agent-footnote').textContent=optimizing||goalPlanning
+  ? 'Local Qwen chooses the investigations and proposes cuts. Python verifies the savings.'
+  : 'Qwen chooses up to three investigations. Python calculates and formats the findings.';
+ if(optimizing)$('optimize').setAttribute('aria-current','page');else $('optimize').removeAttribute('aria-current');
+ if(goalPlanning)$('goal-action').setAttribute('aria-current','page');else $('goal-action').removeAttribute('aria-current');
+ $('evidence-section').hidden=view.name!=='transactions';
+ document.querySelector('.dashboard').hidden=view.name==='transactions';
+ $('view-title').textContent=view.title;$('view-description').textContent=view.description;
+ $('view-breadcrumb').textContent=view.title;
+ document.querySelectorAll('.rail nav a').forEach(link=>{
+  const selected=link.getAttribute('href')===key;
+  link.classList.toggle('active',selected);
+  if(selected)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');
+ });
+ document.title=view.title+' · Budget Lens';
+ if(focus)$('view-title').focus({preventScroll:true});
+}
+document.querySelectorAll('a[href^="#"]').forEach(link=>{
+ if(link.classList.contains('skip-link')||!Object.hasOwn(views,link.getAttribute('href')))return;
+ link.addEventListener('click',event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();const hash=link.getAttribute('href');
+  if(location.hash!==hash)history.pushState(null,'',hash);
+  showView(hash,true);
+ });
+});
+window.addEventListener('popstate',()=>showView(location.hash));
+window.addEventListener('hashchange',()=>showView(location.hash));
+showView(location.hash);
+$('explain').onclick=async()=>{
+ let b=$('explain'),started=Date.now(),controller=new AbortController();
+ $('optimize').disabled=true;
+ $('goal-submit').disabled=true;
+ b.disabled=true;b.textContent='Analyzing…';$('month').disabled=true;$('load').disabled=true;
+ $('question').disabled=true;$('tools').textContent='Waiting for actual tool receipts. Completed tools appear here immediately.';$('iat-run-status').textContent='Running';
+ resetFriendlyFindings();
+ resetIatDiagram(true);
+ $('answer').setAttribute('aria-live','polite');
+ $('answer').textContent='Investigating your spending. Open Actual IAT tool activity to watch the live workflow.';
+ const progress=()=>{let seconds=Math.floor((Date.now()-started)/1000);$('label').textContent='Local IAT investigation · '+seconds+' seconds elapsed';$('status').textContent=seconds<90?'Local model is choosing investigations. Python handles the calculations.':'Still waiting. Completed evidence will be retained; the agent-run limit is four minutes.'};
+ progress();let timer=setInterval(progress,1000),deadline=setTimeout(()=>controller.abort(),270000);
+ try{
+  let r=await streamInvestigation({month:$('month').value,message:$('question').value},controller.signal);
+  render(r.report);renderTransactionGraph();renderFriendlyFindings(r);
+  $('tools').textContent=r.tools.length?JSON.stringify(r.tools,null,2):'No tool receipts were returned for this request.';
+  $('iat-run-status').textContent=r.status==='COMPLETE'?'Complete':r.status==='PARTIAL'?'Partial':'Overview only';
+  finishIatDiagram(r.status);
+  if(r.error)$('tools').textContent+='\n\nInvestigation diagnostic: '+r.error;
+  $('status').textContent=r.status==='COMPLETE'?'Investigation complete. Findings calculated by Python.':r.status==='PARTIAL'?'Partial investigation. Findings retain completed tool evidence.':'Agent investigation unavailable. Showing the calculated overview only.';
+ }catch(e){
+  finishIatDiagram('ERROR');
+  let message=e.name==='AbortError'?'No server response after 4.5 minutes. The browser stopped waiting; server work may still be finishing. Check the server terminal before retrying.':e.message;
+  $('answer').textContent=message;$('label').textContent='Explanation request failed.';$('status').textContent=message;$('iat-run-status').textContent='Request failed';$('tools').textContent='No completed response received. Tool execution cannot be confirmed from the browser.';
+ }finally{
+  clearInterval(timer);clearTimeout(deadline);b.disabled=false;b.textContent='Explain my spending ↗';$('month').disabled=false;$('load').disabled=false;$('question').disabled=false;$('optimize').disabled=!current||current.month!==$('month').value;$('goal-submit').disabled=false;
+ }
+};
+$('optimize').onclick=()=>{
+ if(location.hash!=='#optimize'){
+  history.pushState(null,'','#optimize');
+  showView('#optimize',true);
+ }
+ return runOptimization();
+};
+$('goal-action').onclick=()=>{
+ if(location.hash!=='#goal')history.pushState(null,'','#goal');
+ showView('#goal',true);
+};
+$('goal-form').onsubmit=runGoal;
+(async()=>{try{for(let m of await request('/months'))element('option',new Date(m+'-01T12:00:00').toLocaleDateString('en-IN',{month:'short',year:'numeric'}),$('month')).value=m;$('month').value='2026-11';await load()}catch(e){$('status').textContent=e.message}})();
+</script>
+<script src="dropdowns.js?v=1"></script>
+</html>

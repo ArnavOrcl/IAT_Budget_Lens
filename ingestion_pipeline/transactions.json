@@ -1,0 +1,1466 @@
+[
+  {
+    "id": "TX-0001",
+    "date": "2026-06-01",
+    "category": "Housing",
+    "merchant": "HavenNest Rentals",
+    "amount_paise": 1500000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0002",
+    "date": "2026-06-01",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 130000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0003",
+    "date": "2026-06-02",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 130000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0004",
+    "date": "2026-06-03",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 130000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0005",
+    "date": "2026-06-04",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 130000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0006",
+    "date": "2026-06-01",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0007",
+    "date": "2026-06-02",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0008",
+    "date": "2026-06-03",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0009",
+    "date": "2026-06-04",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0010",
+    "date": "2026-06-05",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0011",
+    "date": "2026-06-06",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0012",
+    "date": "2026-06-07",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0013",
+    "date": "2026-06-08",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0014",
+    "date": "2026-06-01",
+    "category": "Dining",
+    "merchant": "Moonbuks",
+    "amount_paise": 20000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0015",
+    "date": "2026-06-02",
+    "category": "Dining",
+    "merchant": "Moonbuks",
+    "amount_paise": 20000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0016",
+    "date": "2026-06-01",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0017",
+    "date": "2026-06-02",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0018",
+    "date": "2026-06-03",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0019",
+    "date": "2026-06-04",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0020",
+    "date": "2026-06-01",
+    "category": "Transport",
+    "merchant": "GoCabby",
+    "amount_paise": 35000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0021",
+    "date": "2026-06-02",
+    "category": "Transport",
+    "merchant": "GoCabby",
+    "amount_paise": 35000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0022",
+    "date": "2026-06-01",
+    "category": "Shopping",
+    "merchant": "Akazons",
+    "amount_paise": 180000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0023",
+    "date": "2026-06-02",
+    "category": "Shopping",
+    "merchant": "Akazons",
+    "amount_paise": 170000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0024",
+    "date": "2026-06-01",
+    "category": "Subscriptions",
+    "merchant": "Flickora",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0025",
+    "date": "2026-06-01",
+    "category": "Subscriptions",
+    "merchant": "FitOrbit",
+    "amount_paise": 45000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0026",
+    "date": "2026-06-01",
+    "category": "Housing",
+    "merchant": "PocketVault Transfer",
+    "amount_paise": 200000,
+    "kind": "transfer"
+  },
+  {
+    "id": "TX-0027",
+    "date": "2026-07-01",
+    "category": "Housing",
+    "merchant": "HavenNest Rentals",
+    "amount_paise": 1500000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0028",
+    "date": "2026-07-01",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 133000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0029",
+    "date": "2026-07-02",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 133000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0030",
+    "date": "2026-07-03",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 133000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0031",
+    "date": "2026-07-04",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 133000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0032",
+    "date": "2026-07-01",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0033",
+    "date": "2026-07-02",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0034",
+    "date": "2026-07-03",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0035",
+    "date": "2026-07-04",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0036",
+    "date": "2026-07-05",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0037",
+    "date": "2026-07-06",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0038",
+    "date": "2026-07-07",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0039",
+    "date": "2026-07-08",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0040",
+    "date": "2026-07-09",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0041",
+    "date": "2026-07-01",
+    "category": "Dining",
+    "merchant": "Moonbuks",
+    "amount_paise": 20000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0042",
+    "date": "2026-07-02",
+    "category": "Dining",
+    "merchant": "Moonbuks",
+    "amount_paise": 20000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0043",
+    "date": "2026-07-01",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0044",
+    "date": "2026-07-02",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0045",
+    "date": "2026-07-03",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0046",
+    "date": "2026-07-04",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0047",
+    "date": "2026-07-01",
+    "category": "Transport",
+    "merchant": "GoCabby",
+    "amount_paise": 35000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0048",
+    "date": "2026-07-02",
+    "category": "Transport",
+    "merchant": "GoCabby",
+    "amount_paise": 35000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0049",
+    "date": "2026-07-01",
+    "category": "Shopping",
+    "merchant": "Akazons",
+    "amount_paise": 180000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0050",
+    "date": "2026-07-02",
+    "category": "Shopping",
+    "merchant": "Akazons",
+    "amount_paise": 170000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0051",
+    "date": "2026-07-01",
+    "category": "Subscriptions",
+    "merchant": "Flickora",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0052",
+    "date": "2026-07-01",
+    "category": "Subscriptions",
+    "merchant": "FitOrbit",
+    "amount_paise": 45000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0053",
+    "date": "2026-07-01",
+    "category": "Housing",
+    "merchant": "PocketVault Transfer",
+    "amount_paise": 200000,
+    "kind": "transfer"
+  },
+  {
+    "id": "TX-0054",
+    "date": "2026-08-01",
+    "category": "Housing",
+    "merchant": "HavenNest Rentals",
+    "amount_paise": 1500000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0055",
+    "date": "2026-08-01",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 136000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0056",
+    "date": "2026-08-02",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 136000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0057",
+    "date": "2026-08-03",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 136000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0058",
+    "date": "2026-08-04",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 136000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0059",
+    "date": "2026-08-01",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0060",
+    "date": "2026-08-02",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0061",
+    "date": "2026-08-03",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0062",
+    "date": "2026-08-04",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0063",
+    "date": "2026-08-05",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0064",
+    "date": "2026-08-06",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0065",
+    "date": "2026-08-07",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0066",
+    "date": "2026-08-08",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0067",
+    "date": "2026-08-09",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0068",
+    "date": "2026-08-10",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0069",
+    "date": "2026-08-01",
+    "category": "Dining",
+    "merchant": "Moonbuks",
+    "amount_paise": 20000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0070",
+    "date": "2026-08-02",
+    "category": "Dining",
+    "merchant": "Moonbuks",
+    "amount_paise": 20000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0071",
+    "date": "2026-08-01",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0072",
+    "date": "2026-08-02",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0073",
+    "date": "2026-08-03",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0074",
+    "date": "2026-08-04",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0075",
+    "date": "2026-08-01",
+    "category": "Transport",
+    "merchant": "GoCabby",
+    "amount_paise": 35000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0076",
+    "date": "2026-08-02",
+    "category": "Transport",
+    "merchant": "GoCabby",
+    "amount_paise": 35000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0077",
+    "date": "2026-08-01",
+    "category": "Shopping",
+    "merchant": "Akazons",
+    "amount_paise": 180000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0078",
+    "date": "2026-08-02",
+    "category": "Shopping",
+    "merchant": "Akazons",
+    "amount_paise": 170000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0079",
+    "date": "2026-08-01",
+    "category": "Subscriptions",
+    "merchant": "Flickora",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0080",
+    "date": "2026-08-01",
+    "category": "Subscriptions",
+    "merchant": "FitOrbit",
+    "amount_paise": 45000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0081",
+    "date": "2026-08-01",
+    "category": "Housing",
+    "merchant": "PocketVault Transfer",
+    "amount_paise": 200000,
+    "kind": "transfer"
+  },
+  {
+    "id": "TX-0082",
+    "date": "2026-09-01",
+    "category": "Housing",
+    "merchant": "HavenNest Rentals",
+    "amount_paise": 1500000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0083",
+    "date": "2026-09-01",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 139000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0084",
+    "date": "2026-09-02",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 139000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0085",
+    "date": "2026-09-03",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 139000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0086",
+    "date": "2026-09-04",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 139000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0087",
+    "date": "2026-09-01",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0088",
+    "date": "2026-09-02",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0089",
+    "date": "2026-09-03",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0090",
+    "date": "2026-09-04",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0091",
+    "date": "2026-09-05",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0092",
+    "date": "2026-09-06",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0093",
+    "date": "2026-09-07",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0094",
+    "date": "2026-09-08",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0095",
+    "date": "2026-09-09",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0096",
+    "date": "2026-09-10",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0097",
+    "date": "2026-09-11",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0098",
+    "date": "2026-09-01",
+    "category": "Dining",
+    "merchant": "Moonbuks",
+    "amount_paise": 20000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0099",
+    "date": "2026-09-02",
+    "category": "Dining",
+    "merchant": "Moonbuks",
+    "amount_paise": 20000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0100",
+    "date": "2026-09-01",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0101",
+    "date": "2026-09-02",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0102",
+    "date": "2026-09-03",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0103",
+    "date": "2026-09-04",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0104",
+    "date": "2026-09-01",
+    "category": "Transport",
+    "merchant": "GoCabby",
+    "amount_paise": 35000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0105",
+    "date": "2026-09-02",
+    "category": "Transport",
+    "merchant": "GoCabby",
+    "amount_paise": 35000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0106",
+    "date": "2026-09-01",
+    "category": "Shopping",
+    "merchant": "Akazons",
+    "amount_paise": 180000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0107",
+    "date": "2026-09-02",
+    "category": "Shopping",
+    "merchant": "Akazons",
+    "amount_paise": 170000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0108",
+    "date": "2026-09-01",
+    "category": "Subscriptions",
+    "merchant": "Flickora",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0109",
+    "date": "2026-09-01",
+    "category": "Subscriptions",
+    "merchant": "FitOrbit",
+    "amount_paise": 45000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0110",
+    "date": "2026-09-01",
+    "category": "Subscriptions",
+    "merchant": "MelodyPlus",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0111",
+    "date": "2026-09-01",
+    "category": "Housing",
+    "merchant": "PocketVault Transfer",
+    "amount_paise": 200000,
+    "kind": "transfer"
+  },
+  {
+    "id": "TX-0112",
+    "date": "2026-10-01",
+    "category": "Housing",
+    "merchant": "HavenNest Rentals",
+    "amount_paise": 1500000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0113",
+    "date": "2026-10-01",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 142000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0114",
+    "date": "2026-10-02",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 142000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0115",
+    "date": "2026-10-03",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 142000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0116",
+    "date": "2026-10-04",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 142000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0117",
+    "date": "2026-10-01",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0118",
+    "date": "2026-10-02",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0119",
+    "date": "2026-10-03",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0120",
+    "date": "2026-10-04",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0121",
+    "date": "2026-10-05",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0122",
+    "date": "2026-10-06",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0123",
+    "date": "2026-10-07",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0124",
+    "date": "2026-10-08",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0125",
+    "date": "2026-10-09",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0126",
+    "date": "2026-10-10",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0127",
+    "date": "2026-10-11",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0128",
+    "date": "2026-10-12",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0129",
+    "date": "2026-10-01",
+    "category": "Dining",
+    "merchant": "Moonbuks",
+    "amount_paise": 20000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0130",
+    "date": "2026-10-02",
+    "category": "Dining",
+    "merchant": "Moonbuks",
+    "amount_paise": 20000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0131",
+    "date": "2026-10-01",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0132",
+    "date": "2026-10-02",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0133",
+    "date": "2026-10-03",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0134",
+    "date": "2026-10-04",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0135",
+    "date": "2026-10-01",
+    "category": "Transport",
+    "merchant": "GoCabby",
+    "amount_paise": 35000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0136",
+    "date": "2026-10-02",
+    "category": "Transport",
+    "merchant": "GoCabby",
+    "amount_paise": 35000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0137",
+    "date": "2026-10-01",
+    "category": "Shopping",
+    "merchant": "Akazons",
+    "amount_paise": 180000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0138",
+    "date": "2026-10-02",
+    "category": "Shopping",
+    "merchant": "Akazons",
+    "amount_paise": 170000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0139",
+    "date": "2026-10-01",
+    "category": "Subscriptions",
+    "merchant": "Flickora",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0140",
+    "date": "2026-10-01",
+    "category": "Subscriptions",
+    "merchant": "FitOrbit",
+    "amount_paise": 45000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0141",
+    "date": "2026-10-01",
+    "category": "Subscriptions",
+    "merchant": "MelodyPlus",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0142",
+    "date": "2026-10-01",
+    "category": "Housing",
+    "merchant": "PocketVault Transfer",
+    "amount_paise": 200000,
+    "kind": "transfer"
+  },
+  {
+    "id": "TX-0143",
+    "date": "2026-11-01",
+    "category": "Housing",
+    "merchant": "HavenNest Rentals",
+    "amount_paise": 1500000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0144",
+    "date": "2026-11-01",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 145000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0145",
+    "date": "2026-11-02",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 145000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0146",
+    "date": "2026-11-03",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 145000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0147",
+    "date": "2026-11-04",
+    "category": "Groceries",
+    "merchant": "Grocerly Market",
+    "amount_paise": 145000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0148",
+    "date": "2026-11-01",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0149",
+    "date": "2026-11-02",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0150",
+    "date": "2026-11-03",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0151",
+    "date": "2026-11-04",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0152",
+    "date": "2026-11-05",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0153",
+    "date": "2026-11-06",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0154",
+    "date": "2026-11-07",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0155",
+    "date": "2026-11-08",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0156",
+    "date": "2026-11-09",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0157",
+    "date": "2026-11-10",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0158",
+    "date": "2026-11-11",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0159",
+    "date": "2026-11-12",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0160",
+    "date": "2026-11-13",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0161",
+    "date": "2026-11-14",
+    "category": "Dining",
+    "merchant": "DashDish",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0162",
+    "date": "2026-11-01",
+    "category": "Dining",
+    "merchant": "Moonbuks",
+    "amount_paise": 20000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0163",
+    "date": "2026-11-02",
+    "category": "Dining",
+    "merchant": "Moonbuks",
+    "amount_paise": 20000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0164",
+    "date": "2026-11-03",
+    "category": "Dining",
+    "merchant": "Moonbuks",
+    "amount_paise": 20000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0165",
+    "date": "2026-11-04",
+    "category": "Dining",
+    "merchant": "Moonbuks",
+    "amount_paise": 20000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0166",
+    "date": "2026-11-05",
+    "category": "Dining",
+    "merchant": "Moonbuks",
+    "amount_paise": 20000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0167",
+    "date": "2026-11-01",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0168",
+    "date": "2026-11-02",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0169",
+    "date": "2026-11-03",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0170",
+    "date": "2026-11-04",
+    "category": "Transport",
+    "merchant": "MetroHop",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0171",
+    "date": "2026-11-01",
+    "category": "Transport",
+    "merchant": "GoCabby",
+    "amount_paise": 35000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0172",
+    "date": "2026-11-02",
+    "category": "Transport",
+    "merchant": "GoCabby",
+    "amount_paise": 35000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0173",
+    "date": "2026-11-03",
+    "category": "Transport",
+    "merchant": "GoCabby",
+    "amount_paise": 35000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0174",
+    "date": "2026-11-04",
+    "category": "Transport",
+    "merchant": "GoCabby",
+    "amount_paise": 35000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0175",
+    "date": "2026-11-05",
+    "category": "Transport",
+    "merchant": "GoCabby",
+    "amount_paise": 35000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0176",
+    "date": "2026-11-01",
+    "category": "Shopping",
+    "merchant": "Akazons",
+    "amount_paise": 180000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0177",
+    "date": "2026-11-02",
+    "category": "Shopping",
+    "merchant": "Akazons",
+    "amount_paise": 170000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0178",
+    "date": "2026-11-01",
+    "category": "Shopping",
+    "merchant": "VoltNest Appliances",
+    "amount_paise": 280000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0179",
+    "date": "2026-11-01",
+    "category": "Shopping",
+    "merchant": "Akazons",
+    "amount_paise": -50000,
+    "kind": "refund"
+  },
+  {
+    "id": "TX-0180",
+    "date": "2026-11-01",
+    "category": "Subscriptions",
+    "merchant": "Flickora",
+    "amount_paise": 40000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0181",
+    "date": "2026-11-01",
+    "category": "Subscriptions",
+    "merchant": "FitOrbit",
+    "amount_paise": 45000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0182",
+    "date": "2026-11-01",
+    "category": "Subscriptions",
+    "merchant": "MelodyPlus",
+    "amount_paise": 30000,
+    "kind": "expense"
+  },
+  {
+    "id": "TX-0183",
+    "date": "2026-11-01",
+    "category": "Housing",
+    "merchant": "PocketVault Transfer",
+    "amount_paise": 200000,
+    "kind": "transfer"
+  }
+]

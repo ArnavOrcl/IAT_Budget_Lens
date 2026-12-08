@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Live IAT workflow · Budget Lens</title>
+ <link rel="stylesheet" href="/ui/flat-dashboard.css?v=32">
+ <link rel="stylesheet" href="/ui/iat-working.css?v=5">
+ <script src="/ui/iat-run-trace.js?v=1" defer></script>
+ <script src="/ui/execution-diagram.js?v=11" defer></script>
+ <script src="/ui/iat-working.js?v=3" defer></script>
+</head>
+<body class="iat-standalone">
+ <main class="iat-execution" aria-labelledby="iat-execution-title">
+  <div class="section-heading">
+   <h1 id="iat-execution-title">Live IAT workflow</h1>
+   <span id="iat-run-status" class="iat-run-status" role="status">Ready</span>
+  </div>
+  <p>Native IAT investigator · local Qwen · Python-verified findings</p>
+  <div class="iat-workflow-layout">
+   <div class="iat-workflow-canvas">
+    <div class="execution-diagram" id="iat-live-graph" data-layout="horizontal" role="region" aria-label="Horizontal workflow diagram" tabindex="0"></div>
+    <div class="execution-key"><span><i class="key-running"></i>Running</span><span><i class="key-complete"></i>Completed</span><span><i class="key-failed"></i>Failed</span><span><i class="key-idle"></i>Not called</span></div>
+    <p id="execution-live-status" class="execution-live-status" role="status">Start an investigation in Budget Lens to watch it here.</p>
+   </div>
+   <aside class="iat-workflow-evidence" aria-label="Execution evidence">
+    <details class="execution-event-details" open>
+     <summary>Execution timeline</summary>
+     <ol id="execution-event-log" class="iat-timeline" tabindex="0" role="list" aria-label="Execution events, newest first"></ol>
+     <p class="iat-timeline-empty">Events appear when a run starts.</p>
+    </details>
+    <details class="execution-receipt-details" open>
+     <summary>Returned tool receipts</summary>
+     <pre id="tools" class="tool-output" tabindex="0" aria-label="Tool receipt data">No tool receipts yet.</pre>
+    </details>
+    <p class="iat-receipt-note">Live backend events drive the diagram. Numbers show completion order.</p>
+   </aside>
+  </div>
+ </main>
+</body>
+</html>
